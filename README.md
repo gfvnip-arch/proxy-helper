@@ -2,29 +2,24 @@
 
 # 铃奈 · 代理小助手
 
-把本地代理和出口代理接起来，按应用选择哪些连接走直连。
+将本机前置代理接到指定出口，按规则或按应用分流。
 
-**[下载 Windows x64 便携版](https://github.com/gfvnip-arch/proxy-helper/releases/download/v0.1.27.12/Proxy-Helper-0.1.27.12-windows-x64.zip)**　 · 　[0.1.27.12](https://github.com/gfvnip-arch/proxy-helper/releases/tag/v0.1.27.12)　 · 　[校验文件](https://github.com/gfvnip-arch/proxy-helper/releases/download/v0.1.27.12/SHA256SUMS.txt)
+**[下载 Windows x64 便携版](https://github.com/gfvnip-arch/proxy-helper/releases/download/v1.0.0/Proxy-Helper-1.0.0-windows-x64.zip)**　 · 　[1.0.0](https://github.com/gfvnip-arch/proxy-helper/releases/tag/v1.0.0)　 · 　[SHA-256](https://github.com/gfvnip-arch/proxy-helper/releases/download/v1.0.0/SHA256SUMS.txt)
 
-<img src="assets/proxy-helper-0.1.27.12.png" width="356" alt="铃奈代理小助手的连接页，显示当前出口、代理线路与断网守护">
+<img src="assets/proxy-helper-light.png" width="44%" alt="铃奈日间模式的连接页">　<img src="assets/proxy-helper-dark.png" width="44%" alt="铃奈夜间模式的连接页">
 
 </div>
 
 ## 第一次连接
 
-1. **解压并打开**　完整解压下载包，运行 `代理小助手-0.1.27.12.exe`。让 `core` 和 `rules` 留在程序旁边。
-2. **填入线路**　启动本地前置代理，在「线路与魔法」核对监听端口。用「智能粘贴」填入自己的出口代理，或手动填写地址和登录信息。
-3. **开始连接**　回到「连接」，选择分流模式，点击「开始连接」。连接成功后，首页会显示当前出口 IP。
+1. 完整解压便携包，保留同目录的 `core` 和 `rules`，运行 `代理小助手-1.0.0.exe`。
+2. 启动本机前置代理。在「线路」中添加自己的出口代理，支持 SOCKS5、HTTP 和 HTTPS。
+3. 回到「连接」，选择「规则分流」或「全局接管」，点击「开始连接」。
 
-## 怎么选分流模式
+## 应用分流
 
-| 你想做什么 | 在哪里设置 |
-| --- | --- |
-| 让国内网站按规则直连，其他流量走代理 | 连接 → 规则分流 |
-| 让新连接统一走代理 | 连接 → 全局接管 |
-| 让某个应用直连 | 守护与日志 → 应用直连 → 管理名单 |
-| 切换出口地址或账号 | 线路与魔法 → 出口代理 |
+在「分流」中可以按实际走向筛选应用。需要让某个应用绕过代理时，打开它右侧的直连开关。如果显示「重连生效」，请在当前传输结束后再重连。
 
-## 断开后仍然无法上网？
+## 解除保护
 
-开启断网守护后，断开代理或退出程序仍会保留保护。要继续使用代理，重新连接即可。要恢复普通网络，请在「守护与日志」中选择「解除保护」。
+开启断网守护后，断开代理或退出程序仍会保留保护。要恢复普通网络，在「连接」页点击「断网守护」，选择「解除保护」。
