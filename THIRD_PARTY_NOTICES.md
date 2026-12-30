@@ -6,9 +6,9 @@
 
 - Copyright (C) 2022 by nekohasekai
 - [上游 v1.14.3 源码](https://github.com/SagerNet/sing-box/tree/v1.14.3)
-- [1.0.0 配套内核源码和构建文件](https://github.com/gfvnip-arch/proxy-helper/releases/download/v1.0.0/sing-box-1.14.3-source.zip)
+- [1.0.8 配套内核源码和构建文件](https://github.com/gfvnip-arch/proxy-helper/releases/download/v1.0.8/sing-box-1.14.3-source.zip)
 
-1.0.0 使用基于 1.14.3 修改的 Windows amd64 内核。修改涉及应用身份识别、进程树、规则匹配与地址记录核验。对应源码包包含修改后的构建输入、依赖源码及其许可。项目与上游作者没有官方隶属或背书关系。
+1.0.8 使用基于 1.14.3 修改的 Windows amd64 内核。修改涉及应用身份识别、进程树、规则热更新、临时直连、分流统计与地址记录核验。对应源码包包含修改后的构建输入、依赖源码及其许可。项目与上游作者没有官方隶属或背书关系。
 
 ## 运行组件和数据
 
